@@ -10,6 +10,8 @@ def summarize(cot: dict) -> dict:
             "short": position["short"],
             "net": position["long"] - position["short"],
             "net_change": position["change_long"] - position["change_short"],
+            "change_long": position["change_long"],
+            "change_short": position["change_short"],
         }
     return {
         "report_date": cot["report_date"],
