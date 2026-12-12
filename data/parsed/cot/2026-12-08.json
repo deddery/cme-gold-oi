@@ -1,0 +1,43 @@
+{
+  "report_date": "2026-12-08",
+  "generated_at": "2026-12-12 02:49",
+  "summary": {
+    "report_date": "2026-12-08",
+    "open_interest": 524503,
+    "change_open_interest": 13317,
+    "categories": {
+      "producer_merchant": {
+        "long": 16979,
+        "short": 15506,
+        "net": 1473,
+        "net_change": 682,
+        "change_long": 75,
+        "change_short": -607
+      },
+      "swap_dealers": {
+        "long": 22401,
+        "short": 203283,
+        "net": -180882,
+        "net_change": -13137,
+        "change_long": -2772,
+        "change_short": 10365
+      },
+      "managed_money": {
+        "long": 126159,
+        "short": 24188,
+        "net": 101971,
+        "net_change": 9409,
+        "change_long": 4875,
+        "change_short": -4534
+      },
+      "other_reportables": {
+        "long": 77978,
+        "short": 23494,
+        "net": 54484,
+        "net_change": 2190,
+        "change_long": 1289,
+        "change_short": -901
+      }
+    }
+  }
+}
