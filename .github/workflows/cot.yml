@@ -4,8 +4,9 @@ name: Update CFTC COT Gold
 on:
   workflow_dispatch:
   schedule:
-    # CFTC publishes COT every Friday ~15:30 US Eastern (19:30 UTC EDT / 20:30 UTC EST).
-    # 21:17 UTC Friday = 04:17 Saturday in Bangkok.
+    # CFTC normally publishes Wednesdays and Fridays at 15:30 US Eastern.
+    # 21:17 UTC Wednesday/Friday = 04:17 Thursday/Saturday in Bangkok.
+    - cron: "17 21 * * 3"
     - cron: "17 21 * * 5"
 
 permissions:
